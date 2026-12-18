@@ -17,7 +17,6 @@
   box-sizing: border-box;
 }
 
-/* Sobrescreve os estilos padrão do Vite (index.css) */
 body {
   display: block;
   margin: 0;
@@ -41,7 +40,6 @@ h1 {
   line-height: 1.2;
 }
 
-/* Cartão que envolve formulário e lista */
 #root > div {
   padding: 24px;
   background: var(--surface);
@@ -82,7 +80,6 @@ input[type='text']::placeholder {
   color: var(--muted);
 }
 
-/* Botões */
 button {
   padding: 10px 16px;
   font: inherit;
@@ -109,14 +106,12 @@ form button[type='submit']:hover {
   border-color: var(--accent-hover);
 }
 
-/* Foco visível para navegação por teclado */
 input:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-/* Lista */
 ul {
   margin: 0;
   padding: 0;
@@ -147,7 +142,6 @@ li button {
   font-size: 0.875rem;
 }
 
-/* Último botão do item = Remover */
 li button:last-of-type {
   color: var(--danger);
 }
@@ -156,7 +150,6 @@ li button:last-of-type:hover {
   border-color: var(--danger);
 }
 
-/* Mensagem de lista vazia (li sem span) */
 li:not(:has(span)) {
   color: var(--muted);
 }

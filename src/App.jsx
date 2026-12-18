@@ -26,7 +26,6 @@ function App() {
     setName('');
   }
 
-  // Chamada ao clicar em "Editar": coloca o item no input
   function editItem(item) {
     setEditingId(item.id);
     setName(item.name);
@@ -35,7 +34,6 @@ function App() {
     inputRef.current.focus({ preventScroll: true })
   }
 
-  // Chamada ao enviar o formulário durante a edição: salva a alteração
   function updateItem(newName) {
     setItems(
       items.map((item) =>
@@ -53,7 +51,6 @@ function App() {
   function removeItem(id) {
     setItems(items.filter((item) => item.id !== id));
 
-    // Se o item removido estava sendo editado, limpa o formulário
     if (id === editingId) cancelEdit();
   }
 
