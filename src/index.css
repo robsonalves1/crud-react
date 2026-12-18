@@ -1,27 +1,17 @@
 :root {
-  --bg: #eef1f4;
+  --bg: #ffffff;
   --surface: #ffffff;
   --ink: #1d2430;
   --muted: #5d6877;
   --line: #d5dbe3;
-  --accent: #1f6f8b;
-  --accent-hover: #185a72;
+  --accent: #01131a;
+  --accent-hover: #0d3f52;
   --danger: #b3372f;
+  --beige: #f5f5dc;
   --radius: 8px;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #14181d;
-    --surface: #1d232b;
-    --ink: #e7ebf0;
-    --muted: #9aa5b3;
-    --line: #2f3844;
-    --accent: #4aa3c2;
-    --accent-hover: #6bb8d3;
-    --danger: #ef7b72;
-  }
-}
+
 
 * {
   box-sizing: border-box;
@@ -57,6 +47,7 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+  background-color: #f5f5dc;
 }
 
 /* Formulário */
